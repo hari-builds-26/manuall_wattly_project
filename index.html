@@ -1,609 +1,1002 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-      <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-        rel="stylesheet">
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>wattly-landing page
-    </title>
+
+    <title>Wattly - Home Energy Intelligence</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
 </head>
-<body class="p-3 bg-dark text-white">
-    
-<header>
 
-    <nav class="navbar navbar-dark bg-dark p-3">
+<body class="bg-dark text-white">
 
-        <div class="container-fluid d-flex justify-content-between align-items-center">
+    <!-- ================= NAVBAR ================= -->
 
-            
-            <div class="d-flex align-items-center gap-2">
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-black">
+            <div class="container">
 
-                <img src="wattly_logo.png" alt="Wattly Logo" class="logo">
-
-                <h3 class="mb-0 text-white">Wattly</h3>
-
-            </div>
-
-            <div class="d-flex align-items-center gap-4">
-
-                <a href="#features" class="nav-link text-white">
-                    Features
+                <!-- Logo -->
+                <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                    <img src="wattly_logo.png" alt="Wattly Logo" width="30">
+                    <span class="fw-bold">Wattly</span>
                 </a>
 
-                <a href="#dashboard" class="nav-link text-white">
-                    Dashboard
-                </a>
+                <!-- Mobile Menu Button -->
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
 
-                <a href="#how-it-works" class="nav-link text-white">
-                    How It Works
-                </a>
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-                <a href="#reviews" class="nav-link text-white">
-                    Reviews
-                </a>
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="navbarMenu">
 
-            </div>
+                    <ul class="navbar-nav mx-auto gap-lg-3">
+                        <li class="nav-item">
+                            <a href="#features" class="nav-link">Features</a>
+                        </li>
 
+                        <li class="nav-item">
+                            <a href="#dashboard" class="nav-link">Dashboard</a>
+                        </li>
 
-            
-            <div class="d-flex align-items-center gap-2">
+                        <li class="nav-item">
+                            <a href="#how-it-works" class="nav-link">How It Works</a>
+                        </li>
 
-                <a href="login.html" class="btn btn-primary rounded shadow">
-                    sign-in
-                     </a> 
+                        <li class="nav-item">
+                            <a href="#reviews" class="nav-link">Reviews</a>
+                        </li>
+                    </ul>
 
-                <a href="login.html" class="btn btn-primary rounded shadow">
-                    Get stated for free
-                     </a> 
+                    <!-- Navbar Buttons -->
+                    <div class="d-flex gap-2 mt-3 mt-lg-0">
+                        <a href="login.html" class="btn btn-outline-light">
+                            Sign In
+                        </a>
 
-            </div>
+                        <a href="sign-up.html" class="btn btn-primary">
+                            Get Started Free
+                        </a>
+                    </div>
 
-        </div>
-
-    </nav>
-
-</header>
-
-<main class="text-center m-3">
-
-    <section class="text-center my-5 p-3 bg-dark">
-        <h3 class="container bg-primary text-white border rounded-5 p-3 m-1 fw-semibold">
-            Real-time home energy intelligence
-        </h3>
-
-        
-
-        <h1 class="display-4 fw-bold text-white">
-            Monitor Every Watt.
-        </h1>
-        <h1 class="display-4 fw-bold text-white">
-            Cut Your Bill in Half.
-        </h1>
-
-        <p class="lead text-white">
-            Wattly gives you live visibility into every circuit in your home — detect waste, automate savings, and reduce your carbon footprint with zero effort.
-        </p>
-        <div class="d-flex gap-3 justify-content-center flex-wrap">
-
-            <button class="btn btn-primary btn-lg rounded shadow">
-             Start Monitoring Free 
-        </button>
-        <button class="btn btn-outline-light btn-lg rounded shadow text-white">
-              See Live Demo </button>
-        </div>
-        <div>
-        <table class="table table-dark mt-5">
-            <thead>
-                <tr>
-                    <th scope="col">28%</th>
-                    <th scope="col">12k+</th>
-                    <th scope="col">$340/yr</th>
-                    <th scope="col">99.9%</th>
-                </tr>
-            </thead>
-           
-                <tr>
-                    <td>Avg bill reduction</td>
-                    <td>Homes monitored</td>
-                    <td>Avg annual savings</td>
-                    <td>Uptime reliability</td>
-                </tr>
-                </table>
                 </div>
-    </section>
-    
-
-    <section class="text-center my-3 p-3 bg-dark">
-
-   
-    <h3 class="container bg-primary text-white border rounded-5 p-1 mx-auto fw-semibold">
-        How It Works
-    </h3>
-
-    
-    <h1 class="fw-bold text-white">
-        Everything You Need to Master Energy
-    </h1>
-
-    
-    <p class="lead text-white">
-        From real-time circuit monitoring to AI-powered predictions,
-        Wattly covers every aspect of home management.
-    </p>
-
-    
-    <div class="d-flex gap-3 justify-content-center flex-wrap">
-
-        
-        <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-             style="width: 18rem;">
-
-            <img src="monitoring.png" class="card-img-top" alt="Monitoring">
-
-            <div class="card-body">
-                <h5 class="card-title">Real-time Monitoring</h5>
-
-                <p class="card-text">
-                    See live power draw on every circuit, updated every second.
-                    Know exactly what's running and how much it costs.
-                </p>
-
-                <button class="btn btn-secondary rounded-3">
-                    Live data
-                </button>
             </div>
-        </div>
+        </nav>
+    </header>
 
-        
-        <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-             style="width: 18rem;">
 
-            <img src="Smart Alerts.png" class="card-img-top" alt="Smart Alerts">
+    <!-- ================= MAIN CONTENT ================= -->
 
-            <div class="card-body">
-                <h5 class="card-title">Smart Alerts</h5>
+    <main>
 
-                <p class="card-text">
-                    Get notified the moment something unusual happens —
-                    a device left on overnight, a surge, or usage spikes
-                    above your threshold.
-                </p>
+        <!-- ================= HERO SECTION ================= -->
 
-                <button class="btn btn-secondary rounded-3">
-                    Instant notifications
-                </button>
+        <section class="container text-center py-5">
+
+            <span class="badge bg-primary rounded-pill mb-4 p-2">
+                Real-time Home Energy Intelligence
+            </span>
+
+            <h1 class="display-4 fw-bold">
+                Monitor Every Watt.
+                <br>
+                Cut Your Bill in Half.
+            </h1>
+
+            <p class="lead text-white-50 col-lg-8 mx-auto my-4">
+                Wattly gives you live visibility into every circuit in your home.
+                Detect waste, automate savings, and reduce your carbon footprint
+                with zero effort.
+            </p>
+
+            <!-- Hero Buttons -->
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+
+                <a href="sign-up.html" class="btn btn-primary btn-lg">
+                    Start Monitoring Free
+                </a>
+
+                <a href="#dashboard" class="btn btn-outline-light btn-lg">
+                    See Live Demo
+                </a>
+
             </div>
-        </div>
 
-     
-        <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-             style="width: 18rem;">
+            <!-- Hero Statistics -->
+            <div class="row row-cols-2 row-cols-md-4 g-4 mt-5">
 
-            <img src="Cost Analytics.png" class="card-img-top" alt="Cost Analytics">
+                <div class="col">
+                    <h3 class="fw-bold">28%</h3>
+                    <p class="text-white-50">Average Bill Reduction</p>
+                </div>
 
-            <div class="card-body">
-                <h5 class="card-title">Cost Analytics</h5>
+                <div class="col">
+                    <h3 class="fw-bold">12K+</h3>
+                    <p class="text-white-50">Homes Monitored</p>
+                </div>
 
-                <p class="card-text">
-                    See your bill broken down by device, room, and time of day.
-                    Forecast your monthly spend before the bill arrives.
-                </p>
+                <div class="col">
+                    <h3 class="fw-bold">$340/yr</h3>
+                    <p class="text-white-50">Average Annual Savings</p>
+                </div>
 
-                <button class="btn btn-secondary rounded-3">
-                    Bill forecasting
-                </button>
+                <div class="col">
+                    <h3 class="fw-bold">99.9%</h3>
+                    <p class="text-white-50">Uptime Reliability</p>
+                </div>
+
             </div>
-        </div>
 
-    
-        <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-             style="width: 18rem;">
-
-            <img src="AI Recommendations.png" class="card-img-top" alt="AI Recommendations">
-
-            <div class="card-body">
-                <h5 class="card-title">AI Recommendations</h5>
-
-                <p class="card-text">
-                    Our engine learns your home's patterns and suggests
-                    the highest-ROI changes — shift laundry to off-peak,
-                    upgrade appliances, and more.
-                </p>
-
-                <button class="btn btn-secondary rounded-3">
-                    Personalized tips
-                </button>
-            </div>
-        </div>
-        <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-             style="width: 18rem;">
-
-            <img src="Carbon Tracking.png" class="card-img-top" alt="Carbon Tracking">
-
-            <div class="card-body">
-                <h5 class="card-title">Carbon Tracking</h5>
-
-                <p class="card-text">
-                    Understand your CO₂ footprint in real time. Set reduction goals and track your green progress month over month.
-                </p>
-
-                <button class="btn btn-secondary rounded-3">
-                    Sustainability
-                </button>
-            </div>
-        </div>
-        <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-             style="width: 18rem;">
-
-            <img src="EV & Solar Ready.png" class="card-img-top" alt="EV & Solar Ready">
-
-            <div class="card-body">
-                <h5 class="card-title">EV & Solar Ready</h5>
-
-                <p class="card-text">
-                    Integrate with your EV charger and solar panels. Optimise charge schedules and see your net energy production.
-                </p>
-
-                <button class="btn btn-secondary rounded-3">
-                   Smart home 
-                </button>
-            </div>
-        </div>
-
-
-
-    </div>
-
-</section>
-<section class=""text-centre my-5 p-3 bg-dark">
-    <h3 class="container bg-primary text-white border rounded-5 p-1 mx-auto fw-semibold">
-        Live Dashboard
-    </h3>
-    <h1 class="fw-bold text-white">
-        Your entire home's energy, at a glance
-        </h1>
-    <p class="lead text-white">
-        One clean dashboard. Live circuit loads, cost forecasts, voltage, and historical trends — everything you need to take control.
-        </p>
-        <div>
-            
-            <img src="wattly_live_dashboard.png" class="img-fluid rounded-3 shadow" alt="Dashboard">
-    
-        </div>
         </section>
 
-        <section class="text-center my-5 p-3 bg-dark">
-            <h3 class="container bg-primary text-white border rounded-5 p-1 mx-auto fw-semibold">
-                How It Works
-            </h3>
-            <h1 class="fw-bold text-white">
-                Up and running in minutes
-                </h1>
-            <p class="lead text-white">
-                No electrician needed. No new hardware. Just connect and monitor.
-                </p>
-                <div class="d-flex gap-3 justify-content-center ">
 
-                    <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-                         style="width: 18rem;">
-    
-                        <img src="step1.png" class="card-img-top" alt="Step 1">
-    
-                        <div class="card-body">
-                            <h5 class="card-title">Connect Your Meter.</h5>
-    
-                            <p class="card-text">
-                                Link your smart meter or utility account in under 5 minutes — no tools required.
-                            </p>
-                        </div>
-                    </div>
-    
-                    <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-                         style="width: 18rem;">
-    
-                        <img src="step2.png" class="card-img-top" alt="Step 2">
-    
-                        <div class="card-body">
-                            <h5 class="card-title">We Map Your Home</h5>
-    
-                            <p class="card-text">
-                                Wattly automatically identifies your circuits and appliances using smart disaggregation.
-                            </p>
-                        </div>
-                    </div>
-    
-                    <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-                         style="width: 18rem;">
-    
-                        <img src="step3.png" class="card-img-top" alt="Step 3">
-    
-                        <div class="card-body">
-                            <h5 class="card-title">Go Live Instantly</h5>
-    
-                            <p class="card-text">
-                                Your dashboard populates with real-time data and 12 months of historical usage.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-                         style="width: 18rem;">
-    
-                        <img src="step4.png" class="card-img-top" alt="Step 4">
-    
-                        <div class="card-body">
-                            <h5 class="card-title">Save Automatically</h5>
-    
-                            <p class="card-text">
-                                Follow AI recommendations, set automations, and watch your energy bill shrink month over month.
-                            </p>
-                        </div>
-                    </div>
-                    </div>
-                    </section>
-        <div class="text-white bg-dark container-fluid p-3 m-3">
-        <table class="table table-dark mt-5">
-            <thead>
-                <tr>
-                    <th scope="col">12,400+</th>
-                    <th scope="col">avg 28%</th>
-                    <th scope="col">$340/yr</th>
-                    <th scope="col">99.9%</th>
-                </tr>
-            </thead>
-            <div class="text-secondary fw-semi bold fs-5 text-center">
-            <tbody>
-                <tr>
-                    <td>Homes connected</td>
-                    <td>Bill reduction</td>
-                    <td>Average annual savings</td>
-                    <td>Uptime reliability</td>
-                </tr>
-            </tbody>
-        </div>
-        </table>
-        </div>
-        
-<section class="benefits-section">
-    <div class="container">
-        <div class="row align-items-center g-5">
+        <!-- ================= FEATURES SECTION ================= -->
 
-            
-            <div class="col-lg-6">
-                <div class="benefits-image">
+        <section id="features" class="container-fluid bg-black py-5">
+
+            <div class="container">
+
+                <!-- Section Heading -->
+                <div class="text-center mb-5">
+
+                    <span class="badge bg-primary rounded-pill mb-3">
+                        OUR FEATURES
+                    </span>
+
+                    <h2 class="fw-bold">
+                        Everything You Need to Master Energy
+                    </h2>
+
+                    <p class="text-white-50">
+                        From real-time circuit monitoring to AI-powered predictions,
+                        Wattly covers every aspect of home energy management.
+                    </p>
+
+                </div>
+
+                <!-- Feature Cards -->
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <img
+                                src="monitoring.png"
+                                class="card-img-top"
+                                alt="Real-time Monitoring">
+
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">
+                                    Real-time Monitoring
+                                </h5>
+
+                                <p class="card-text text-white-50">
+                                    See live power usage on every circuit.
+                                    Know exactly what's running and how much it costs.
+                                </p>
+
+                                <span class="badge bg-primary">
+                                    Live Data
+                                </span>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <img
+                                src="Smart Alerts.png"
+                                class="card-img-top"
+                                alt="Smart Alerts">
+
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">
+                                    Smart Alerts
+                                </h5>
+
+                                <p class="card-text text-white-50">
+                                    Get notified when unusual energy usage,
+                                    device activity or power spikes happen.
+                                </p>
+
+                                <span class="badge bg-primary">
+                                    Instant Notifications
+                                </span>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <img
+                                src="Cost Analytics.png"
+                                class="card-img-top"
+                                alt="Cost Analytics">
+
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">
+                                    Cost Analytics
+                                </h5>
+
+                                <p class="card-text text-white-50">
+                                    Understand your electricity bill by device,
+                                    room and time of day.
+                                </p>
+
+                                <span class="badge bg-primary">
+                                    Bill Forecasting
+                                </span>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Card 4 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <img
+                                src="AI Recommendations.png"
+                                class="card-img-top"
+                                alt="AI Recommendations">
+
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">
+                                    AI Recommendations
+                                </h5>
+
+                                <p class="card-text text-white-50">
+                                    Get intelligent suggestions to reduce
+                                    energy consumption and save money.
+                                </p>
+
+                                <span class="badge bg-primary">
+                                    Personalized Tips
+                                </span>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Card 5 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <img
+                                src="Carbon Tracking.png"
+                                class="card-img-top"
+                                alt="Carbon Tracking">
+
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">
+                                    Carbon Tracking
+                                </h5>
+
+                                <p class="card-text text-white-50">
+                                    Understand your carbon footprint and
+                                    track your environmental progress.
+                                </p>
+
+                                <span class="badge bg-primary">
+                                    Sustainability
+                                </span>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Card 6 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <img
+                                src="EV & Solar Ready.png"
+                                class="card-img-top"
+                                alt="EV and Solar Ready">
+
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">
+                                    EV & Solar Ready
+                                </h5>
+
+                                <p class="card-text text-white-50">
+                                    Connect your EV charger and solar panels
+                                    to manage your energy efficiently.
+                                </p>
+
+                                <span class="badge bg-primary">
+                                    Smart Home
+                                </span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DASHBOARD SECTION ================= -->
+
+        <section id="dashboard" class="container text-center py-5">
+
+            <span class="badge bg-primary rounded-pill mb-3">
+                LIVE DASHBOARD
+            </span>
+
+            <h2 class="fw-bold">
+                Your Entire Home's Energy,
+                <br>
+                At a Glance
+            </h2>
+
+            <p class="text-white-50 col-lg-8 mx-auto my-3">
+                One clean dashboard. Live circuit loads, cost forecasts,
+                voltage and historical trends — everything you need
+                to take control.
+            </p>
+
+            <div class="mt-4">
+                <img
+                    src="wattly_live_dashboard.png"
+                    class="img-fluid rounded-3"
+                    alt="Wattly Live Energy Dashboard">
+            </div>
+
+        </section>
+
+
+        <!-- ================= HOW IT WORKS SECTION ================= -->
+
+        <section id="how-it-works" class="container-fluid bg-black py-5">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+
+                    <span class="badge bg-primary rounded-pill mb-3">
+                        SIMPLE SETUP
+                    </span>
+
+                    <h2 class="fw-bold">
+                        Up and Running in Minutes
+                    </h2>
+
+                    <p class="text-white-50">
+                        No electrician needed. No new hardware.
+                        Just connect and monitor.
+                    </p>
+
+                </div>
+
+                <!-- Steps -->
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+
+                    <!-- Step 1 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <img src="step1.png" class="card-img-top" alt="Connect Meter">
+
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">
+                                    01. Connect Your Meter
+                                </h5>
+
+                                <p class="card-text text-white-50">
+                                    Link your smart meter or utility account
+                                    in just a few minutes.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Step 2 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <img src="step2.png" class="card-img-top" alt="Map Your Home">
+
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">
+                                    02. We Map Your Home
+                                </h5>
+
+                                <p class="card-text text-white-50">
+                                    Wattly identifies your circuits
+                                    and appliances automatically.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Step 3 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <img src="step3.png" class="card-img-top" alt="Go Live">
+
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">
+                                    03. Go Live Instantly
+                                </h5>
+
+                                <p class="card-text text-white-50">
+                                    Your dashboard displays real-time
+                                    energy usage and trends.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Step 4 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <img src="step4.png" class="card-img-top" alt="Save Automatically">
+
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">
+                                    04. Save Automatically
+                                </h5>
+
+                                <p class="card-text text-white-50">
+                                    Follow smart recommendations
+                                    and reduce your energy bills.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= STATISTICS SECTION ================= -->
+
+        <section class="container-fluid bg-primary py-4">
+
+            <div class="container">
+
+                <div class="row row-cols-2 row-cols-md-4 g-4 text-center">
+
+                    <div class="col">
+                        <h2 class="fw-bold">12,400+</h2>
+                        <p class="mb-0">Homes Connected</p>
+                    </div>
+
+                    <div class="col">
+                        <h2 class="fw-bold">28%</h2>
+                        <p class="mb-0">Bill Reduction</p>
+                    </div>
+
+                    <div class="col">
+                        <h2 class="fw-bold">$340/yr</h2>
+                        <p class="mb-0">Annual Savings</p>
+                    </div>
+
+                    <div class="col">
+                        <h2 class="fw-bold">99.9%</h2>
+                        <p class="mb-0">Uptime Reliability</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= BENEFITS SECTION ================= -->
+
+        <section class="container py-5">
+
+            <div class="row align-items-center g-5">
+
+                <!-- Left Image -->
+                <div class="col-12 col-lg-6">
+
                     <img
                         src="wattly_graph_illustration.png"
-                        alt="Wattly monthly energy savings graph"
-                        class="img-fluid">
+                        class="img-fluid rounded-3"
+                        alt="Wattly Energy Savings Graph">
+
                 </div>
-            </div>
 
-            
-            <div class="col-lg-6">
 
-                <span class="benefits-label">BENEFITS</span>
+                <!-- Right Content -->
+                <div class="col-12 col-lg-6">
 
-                <h2 class="benefits-heading">
-                    Why thousands<br>
-                    trust Wattly
-                </h2>
+                    <span class="badge bg-primary rounded-pill mb-3">
+                        BENEFITS
+                    </span>
 
-                <p class="benefits-description">
-                    Take back control of your electricity —
-                    without changing how you live.
-                </p>
+                    <h2 class="fw-bold">
+                        Why Thousands
+                        <br>
+                        Trust Wattly
+                    </h2>
 
-           
-                <div class="benefit-item">
-                    
+                    <p class="text-white-50 my-3">
+                        Take back control of your electricity
+                        without changing how you live.
+                    </p>
 
-                    <div>
-                        <h5>Know before the bill arrives</h5>
-                        <p>
+
+                    <!-- Benefit 1 -->
+                    <div class="mb-4">
+                        <h5 class="fw-bold">
+                            Know Before the Bill Arrives
+                        </h5>
+
+                        <p class="text-white-50">
                             Real-time cost forecasting means no bill surprises.
-                            See your projected spend update live every second.
+                            See your projected spending.
                         </p>
                     </div>
-                </div>
 
-                
-                <div class="benefit-item">
-                   
 
+                    <!-- Benefit 2 -->
+                    <div class="mb-4">
+                        <h5 class="fw-bold">
+                            Protect Your Appliances
+                        </h5>
+
+                        <p class="text-white-50">
+                            Get alerts about unusual voltage activity
+                            before it affects your appliances.
+                        </p>
+                    </div>
+
+
+                    <!-- Benefit 3 -->
+                    <div class="mb-4">
+                        <h5 class="fw-bold">
+                            Automate Off-Peak Savings
+                        </h5>
+
+                        <p class="text-white-50">
+                            Schedule your appliances to use electricity
+                            during lower-cost periods.
+                        </p>
+                    </div>
+
+
+                    <!-- Benefit 4 -->
                     <div>
-                        <h5>Protect your appliances</h5>
-                        <p>
-                            Voltage anomaly detection alerts you to surges
-                            and sags before they damage expensive appliances.
+                        <h5 class="fw-bold">
+                            Privacy-First Architecture
+                        </h5>
+
+                        <p class="text-white-50">
+                            Your energy information stays protected
+                            with a privacy-focused platform.
                         </p>
                     </div>
-                </div>
 
-         
-                <div class="benefit-item">
-
-
-                    <div>
-                        <h5>Automate off-peak savings</h5>
-                        <p>
-                            Shift your EV charging, dishwasher, and laundry
-                            to off-peak rates automatically — saving 30–50%
-                            on those loads.
-                        </p>
-                    </div>
-                </div>
-
-                
-                <div class="benefit-item">
-                    
-
-                    <div>
-                        <h5>Privacy-first architecture</h5>
-                        <p>
-                            Your energy data never leaves your control.
-                            End-to-end encrypted, GDPR compliant, and no
-                            data selling — ever.
-                        </p>
-                    </div>
                 </div>
 
             </div>
-        </div>
-    </div>
-</section>
 
-<section class="text-center my-5 p-3 bg-dark">
-    <h3 class="container bg-primary text-white border rounded-5 p-1 mx-auto fw-semibold">
-       Testimonials
-    </h3>
-    <h1 class="fw-bold text-white">
-       Homeowners love Wattly
-        </h1>
-    <p class="lead text-white">
-       Real savings from real households — not cherry-picked edge cases.
-        </p>
-        <div class="d-flex gap-3 justify-content-center flex-wrap">
-
-            <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-                 style="width: 18rem;">
-
-                
-
-                <div class="card-body">
-                    <p class="card-text">
-                        "I had no idea my old HVAC was chewing through $90 a month on its own. Wattly flagged it in week one. Replaced the unit and my bill dropped by $120 immediately."
-                    </p>
-                    <h5 class="card-title">Marcus R.</h5>
-                    <img src="review1.png" class="card-img-top" alt="Review 1">
-
-                    
-                </div>
-            </div>
-
-            <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-                 style="width: 18rem;">
-
-                
-
-                <div class="card-body">
-
-                    <p class="card-text">
-                        "The EV charging scheduler alone paid for the subscription. I'm now charging at 11pm every night and saving about $60 a month. The dashboard is also just genuinely beautiful."
-                    </p>
-                    <h5 class="card-title">Sarah C.</h5>
-                    <img src="review2.png" class="card-img-top" alt="Review 2">
-
-                    
-                </div>
-            </div>
-
-            <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-                 style="width: 18rem;">
-
-                
-
-                <div class="card-body">
-                    <p class="card-text">
-                        "Set up in literally 4 minutes. By the end of the first day I had identified three phantom loads I didn't even know existed. Truly a game changer for our family."
-                    </p>
-                     <h5 class="card-title">James P.</h5>
-                     <img src="review3.png" class="card-img-top" alt="Review 3">
-
-                    
-                </div>
-            </div>
-
-            <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-                 style="width: 18rem;">
-                 <div class="card-body">
-                    <p class="card-text">
-                        "As someone with solar panels, the net-metering view is incredible. I can finally see exactly how much I'm exporting vs consuming and optimise accordingly."
-                    </p>
-                     <h5 class="card-title">Aisha L.</h5>
-                     <img src="review4.png" class="card-img-top" alt="Review 4">
-
-                    
-                </div>
-            </div>
-            <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-                 style="width: 18rem;">
-                 <div class="card-body">
-                    <p class="card-text">
-                        "The anomaly alerts are worth it alone. Got a push notification at 2am that my freezer was running warm — saved everything inside by catching it before it fully failed."
-                    </p>
-                     <h5 class="card-title">Tom W.</h5>
-                     <img src="review5.png" class="card-img-top" alt="Review 5">
-
-                    
-                </div>
-            </div>
-            <div class="card bg-dark text-white border rounded-3 shadow p-3 m-2"
-                 style="width: 18rem;">
-                 <div class="card-body">
-                    <p class="card-text">
-                        "My teenage kids were always leaving lights and TVs on. Now we have a family competition on the dashboard leaderboard to see who can use the least. Our bill is down 35%."
-                    </p>
-                     <h5 class="card-title">Nina K.</h5>
-                     <img src="review6.png" class="card-img-top" alt="Review 6">
-
-                    
-                </div>
-            </div>
-            
-
-
-        </div>
         </section>
 
-        <section class="text-center my-5 p-3 bg-dark">
-            <h3 class="container bg-primary text-white border rounded-5 p-1 mx-auto fw-semibold">
-                Get Started
-            </h3>
-            <h1 class="fw-bold text-white">
-                Start saving on your next bill
-                
-                </h1>
-            <p class="lead text-white">
-                Join 12,000+ homeowners who've cut their electricity bills. Free 30-day trial. No credit card required.
-                </p>
-                <div class="d-flex gap-3 justify-content-center flex-wrap">
 
-                    <a href="sign_up.html" class="btn btn-primary btn-lg rounded shadow">
-                    Create Free Account →
-                    </a>
-                    <a href="login.html" class="btn btn-primary btn-lg rounded shadow">
-                    sign-in
-                     </a> 
-                    
+        <!-- ================= TESTIMONIALS SECTION ================= -->
+
+        <section id="reviews" class="container-fluid bg-black py-5">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+
+                    <span class="badge bg-primary rounded-pill mb-3">
+                        CUSTOMER REVIEWS
+                    </span>
+
+                    <h2 class="fw-bold">
+                        Homeowners Love Wattly
+                    </h2>
+
+                    <p class="text-white-50">
+                        Real savings from real households.
+                    </p>
+
                 </div>
-                <p class="text-white-50 mt-3">
-                    No hardware · 5-min setup · Cancel anytime
-                </p>
 
-            <footer class="start mt-6 gap-3 d-flex flex-column align-items-center justify-content-center">
-                <img src="wattly_logo.png" alt="Wattly Logo" class="logo">
-                <h3 class="mb-0 text-white">Wattly</h3>
-                <p class="text-white-50">
-                    Home energy intelligence for the modern household. Monitor, understand, and optimise every watt.
-                </p>
-                
-                <a href="https://www.x.com" class="text-white-50 gap-2">
-                    Follow us on Twitter
-                </a>
-                <a href="https://www.linkedin.com" class="text-white-50 gap-2">
-                    Connect on LinkedIn
-                </a>
-                <a href="https://www.y.com" class="text-white-50 gap-2">
-                    Like us on Facebook
-                </a>
-                <a href="https://www.facebook.com" class="text-white-50 ">
-                    Follow us on Facebook
-                </a>
-            </footer>
+
+                <!-- Review Cards -->
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+                    <!-- Review 1 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <div class="card-body">
+                                <p class="text-warning">★★★★★</p>
+
+                                <p class="card-text text-white-50">
+                                    "Wattly helped me understand where my
+                                    electricity was going. I started saving
+                                    money from the first month."
+                                </p>
+
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="review1.png" alt="Marcus" width="40">
+                                    <h6 class="mb-0">Marcus R.</h6>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Review 2 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <div class="card-body">
+                                <p class="text-warning">★★★★★</p>
+
+                                <p class="card-text text-white-50">
+                                    "The energy dashboard is simple to use.
+                                    I can track my electricity usage
+                                    without any confusion."
+                                </p>
+
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="review2.png" alt="Sarah" width="40">
+                                    <h6 class="mb-0">Sarah C.</h6>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Review 3 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <div class="card-body">
+                                <p class="text-warning">★★★★★</p>
+
+                                <p class="card-text text-white-50">
+                                    "The setup was easy, and I quickly found
+                                    ways to reduce unnecessary electricity
+                                    consumption."
+                                </p>
+
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="review3.png" alt="James" width="40">
+                                    <h6 class="mb-0">James P.</h6>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Review 4 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <div class="card-body">
+                                <p class="text-warning">★★★★★</p>
+
+                                <p class="card-text text-white-50">
+                                    "I can finally understand how much energy
+                                    my solar panels produce and how much
+                                    my home consumes."
+                                </p>
+
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="review4.png" alt="Aisha" width="40">
+                                    <h6 class="mb-0">Aisha L.</h6>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Review 5 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <div class="card-body">
+                                <p class="text-warning">★★★★★</p>
+
+                                <p class="card-text text-white-50">
+                                    "The alerts help me understand unusual
+                                    energy activity and keep track of
+                                    my home appliances."
+                                </p>
+
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="review5.png" alt="Tom" width="40">
+                                    <h6 class="mb-0">Tom W.</h6>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Review 6 -->
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-white border-secondary p-3">
+
+                            <div class="card-body">
+                                <p class="text-warning">★★★★★</p>
+
+                                <p class="card-text text-white-50">
+                                    "Wattly makes energy management easier
+                                    for my entire family. We are more aware
+                                    of our daily usage."
+                                </p>
+
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="review6.png" alt="Nina" width="40">
+                                    <h6 class="mb-0">Nina K.</h6>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
         </section>
+
+
+        <!-- ================= GET STARTED SECTION ================= -->
+
+        <section class="container text-center py-5">
+
+            <span class="badge bg-primary rounded-pill mb-3">
+                GET STARTED
+            </span>
+
+            <h2 class="fw-bold">
+                Start Saving on Your Next Bill
+            </h2>
+
+            <p class="text-white-50 col-lg-8 mx-auto my-3">
+                Join thousands of homeowners who are taking control
+                of their electricity bills with Wattly.
+            </p>
+
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+
+                <a href="sign-up.html" class="btn btn-primary btn-lg">
+                    Create Free Account
+                </a>
+
+                <a href="login.html" class="btn btn-outline-light btn-lg">
+                    Sign In
+                </a>
+
+            </div>
+
+            <p class="text-white-50 mt-3">
+                No hardware · Easy setup · Cancel anytime
+            </p>
+
+        </section>
+
     </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="container-fluid bg-black py-5">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- Brand Information -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <a href="#" class="navbar-brand d-flex align-items-center gap-2 mb-3">
+                        <img src="wattly_logo.png" alt="Wattly Logo" width="30">
+                        <span class="fw-bold text-white">Wattly</span>
+                    </a>
+
+                    <p class="text-white-50">
+                        Home energy intelligence for the modern household.
+                        Monitor, understand and optimise every watt.
+                    </p>
+
+                </div>
+
+
+                <!-- Product Links -->
+                <div class="col-6 col-md-3 col-lg-2">
+
+                    <h6 class="fw-bold">PRODUCT</h6>
+
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="#features" class="link-light link-underline-opacity-0">
+                                Features
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#dashboard" class="link-light link-underline-opacity-0">
+                                Dashboard
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#how-it-works" class="link-light link-underline-opacity-0">
+                                How It Works
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Company Links -->
+                <div class="col-6 col-md-3 col-lg-2">
+
+                    <h6 class="fw-bold">COMPANY</h6>
+
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="#" class="link-light link-underline-opacity-0">
+                                About
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#reviews" class="link-light link-underline-opacity-0">
+                                Reviews
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#" class="link-light link-underline-opacity-0">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Support Links -->
+                <div class="col-6 col-md-3 col-lg-2">
+
+                    <h6 class="fw-bold">SUPPORT</h6>
+
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="#" class="link-light link-underline-opacity-0">
+                                Help Center
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#" class="link-light link-underline-opacity-0">
+                                Community
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#" class="link-light link-underline-opacity-0">
+                                FAQ
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Account Links -->
+                <div class="col-6 col-md-3 col-lg-2">
+
+                    <h6 class="fw-bold">ACCOUNT</h6>
+
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="login.html" class="link-light link-underline-opacity-0">
+                                Sign In
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="sign-up.html" class="link-light link-underline-opacity-0">
+                                Sign Up
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- Footer Bottom -->
+            <hr class="border-secondary my-4">
+
+            <div class="d-flex flex-column flex-md-row justify-content-between gap-3">
+
+                <p class="text-white-50 mb-0">
+                    © 2026 Wattly. All rights reserved.
+                </p>
+
+                <div class="d-flex gap-3">
+
+                    <a href="#" class="link-light link-underline-opacity-0">
+                        Privacy
+                    </a>
+
+                    <a href="#" class="link-light link-underline-opacity-0">
+                        Terms
+                    </a>
+
+                    <a href="#" class="link-light link-underline-opacity-0">
+                        Contact
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
 </body>
 </html>
